@@ -1,3 +1,2 @@
 merhaba text 1
-text2
-commit 3
+
