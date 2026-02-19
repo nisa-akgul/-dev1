@@ -1,2 +1,3 @@
 merhaba text 1
 merhaba text 2
+guncelleme1
